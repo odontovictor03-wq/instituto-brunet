@@ -52,7 +52,7 @@ export const site = {
   // Equipe: ordem de apresentação dos profissionais no site.
   // Para especialidade, WhatsApp (só números, com DDI 55) e Instagram (sem @), preencha os campos.
   equipe: [
-    { nome: "Dr. Paulo Roberto Brunet", cro: "CRO-PR 4625", especialidade: "Ortodontia · Ortopedia Facial · Endodontia", whatsapp: "", instagram: "dr.paulobrunet", foto: foto1 },
+    { nome: "Dr. Paulo Roberto Brunet", cro: "CRO-PR 4625", especialidade: "Ortodontia · Ortopedia Facial · Endodontia", whatsapp: "554195976834", instagram: "dr.paulobrunet", foto: foto1 },
     { nome: "Dra. Indiara Brunet", cro: "CRO-PR 18253", especialidade: "Implantodontia · Harmonização Orofacial", whatsapp: "554196984042", instagram: "draindiarabrunet", foto: foto2 },
     { nome: "Dr. João Guilherme Brunet", cro: "CRO-PR 28614", especialidade: "Odontologia Estética", whatsapp: "554196302548", instagram: "drjoaobrunet", foto: foto3 },
     { nome: "Dra. Giovanna Brunet", cro: "CRO-PR 33247", especialidade: "Implantodontia · Harmonização Orofacial", whatsapp: "554196893080", instagram: "dra.giovannabrunet", foto: foto4 },
